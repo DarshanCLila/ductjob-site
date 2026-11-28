@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DuctJob: HVAC duct sizing with job reports</title>
+<meta name="description" content="Size ducts, save every run to a job, and hand your customer a clean PDF report. iPhone app for HVAC professionals. Pay once, works offline.">
+<style>
+:root{--blue:#0a6bc7;--deep:#083e8c;--ink:#14213d;--muted:#5b6578;--line:#e3e8f0;--bg:#f6f8fb}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;color:var(--ink);line-height:1.55;background:#fff}
+.wrap{max-width:1040px;margin:0 auto;padding:0 22px}
+header{background:linear-gradient(180deg,#1278d6,var(--deep));color:#fff;padding:26px 0 0;overflow:hidden}
+.brand{display:flex;align-items:center;gap:12px;font-weight:700;font-size:20px}
+.brand img{width:44px;height:44px;border-radius:10px}
+.hero{display:grid;grid-template-columns:1.15fr .85fr;gap:36px;align-items:end;padding-top:44px}
+h1{font-size:46px;line-height:1.08;letter-spacing:-.02em;font-weight:800}
+.lead{font-size:19px;color:#dbeaff;margin:18px 0 26px;max-width:30em}
+.cta{display:inline-block;background:#fff;color:var(--deep);font-weight:700;padding:14px 26px;border-radius:12px;text-decoration:none;font-size:17px}
+.price{display:block;margin:14px 0 44px;color:#dbeaff;font-size:15px}
+.hero img{width:100%;max-width:330px;justify-self:center;border-radius:28px 28px 0 0;display:block;box-shadow:0 0 50px rgba(0,0,0,.35)}
+section{padding:64px 0}
+h2{font-size:30px;letter-spacing:-.01em;margin-bottom:10px}
+.sub{color:var(--muted);font-size:17px;max-width:38em;margin-bottom:34px}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.card{border:1px solid var(--line);border-radius:16px;padding:24px;background:#fff}
+.card h3{font-size:18px;margin-bottom:6px}
+.card p{color:var(--muted);font-size:15.5px}
+.alt{background:var(--bg)}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:44px;align-items:center}
+.split img{width:100%;max-width:320px;justify-self:center;border-radius:24px;box-shadow:0 12px 40px rgba(8,62,140,.18)}
+ul.checks{list-style:none;margin-top:16px}
+ul.checks li{padding-left:30px;position:relative;margin-bottom:10px;font-size:16.5px}
+ul.checks li:before{content:"";position:absolute;left:0;top:7px;width:16px;height:9px;border-left:3px solid var(--blue);border-bottom:3px solid var(--blue);transform:rotate(-45deg)}
+.crew{background:var(--deep);color:#fff;border-radius:20px;padding:40px}
+.crew p{color:#dbeaff;max-width:40em;margin-top:8px}
+.crew ol{margin:18px 0 0 20px;color:#fff}
+.crew li{margin-bottom:6px}
+dl dt{font-weight:700;margin-top:22px;font-size:17px}
+dl dd{color:var(--muted);margin-top:4px}
+footer{border-top:1px solid var(--line);padding:28px 0;color:var(--muted);font-size:14px}
+footer a{color:var(--muted);margin-right:18px}
+@media(max-width:780px){h1{font-size:34px}.hero,.split,.grid3{grid-template-columns:1fr}.hero img{max-width:260px}section{padding:44px 0}.crew{padding:28px}}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <div class="brand"><img src="img/icon.png" alt="">DuctJob</div>
+    <div class="hero">
+      <div>
+        <h1>Size the duct. Save the run. Send the report.</h1>
+        <p class="lead">A duct sizing calculator for iPhone that keeps the whole job together and hands your customer a clean PDF.</p>
+        <a class="cta" href="APP_STORE_URL">Get it on the App Store</a>
+        <span class="price">$2.99 once. No subscription, no ads, no account.</span>
+      </div>
+      <img src="img/01-calculator.jpg" alt="DuctJob calculator showing round and rectangular duct sizes for 400 CFM">
+    </div>
+  </div>
+</header>
+
+<section>
+  <div class="wrap">
+    <h2>Built for the job site</h2>
+    <p class="sub">Everything runs on your phone, so it works in a basement, an attic or a new build with no signal.</p>
+    <div class="grid3">
+      <div class="card"><h3>Fast sizing</h3><p>Enter the airflow and get the standard round size plus rectangular options, with velocity and friction for each.</p></div>
+      <div class="card"><h3>The whole job in one place</h3><p>Save each run with a room name and length. See every run and a materials list totalled by duct size.</p></div>
+      <div class="card"><h3>A report with your name on it</h3><p>Share a PDF with your company name, contact details and logo straight from the job.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="alt">
+  <div class="wrap split">
+    <div>
+      <h2>Stop re-typing numbers</h2>
+      <p class="sub" style="margin-bottom:0">Most duct calculators answer one question and forget it. DuctJob remembers the job.</p>
+      <ul class="checks">
+        <li>Size by friction rate or by velocity</li>
+        <li>Galvanized steel, flex duct and fiberglass duct board</li>
+        <li>Rectangular options up to a 4:1 aspect ratio</li>
+        <li>Total length and surface area for ordering</li>
+      </ul>
+    </div>
+    <img src="img/02-job.jpg" alt="A job in DuctJob listing five duct runs with sizes">
+  </div>
+</section>
+
+<section>
+  <div class="wrap split">
+    <img src="img/04-report.jpg" alt="A DuctJob PDF report with company name, duct runs and materials list">
+    <div>
+      <h2>What your customer sees</h2>
+      <p class="sub" style="margin-bottom:0">A one-page report that shows the work behind the quote.</p>
+      <ul class="checks">
+        <li>Your company name, phone, email and logo</li>
+        <li>Every duct run with size, airflow, velocity and friction</li>
+        <li>A materials list by size and material</li>
+        <li>Share by email, messages or any app</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="alt">
+  <div class="wrap">
+    <div class="crew">
+      <h2>Buying for a crew?</h2>
+      <p>Companies can buy DuctJob for every technician in one purchase through Apple Business Manager, at the same price per copy as the App Store.</p>
+      <ol>
+        <li>Sign in to Apple Business Manager and open Apps and Books.</li>
+        <li>Search for DuctJob and enter the number of licenses.</li>
+        <li>Assign the licenses to your technicians' iPhones.</li>
+      </ol>
+      <p>Questions about crew purchases: <a href="mailto:darshan@cloudnt.in" style="color:#fff">darshan@cloudnt.in</a></p>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>Questions</h2>
+    <dl>
+      <dt>How does it calculate?</dt>
+      <dd>Friction loss uses the Darcy equation with the Altshul-Tsal friction factor for standard air. Rectangular ducts use the Huebscher equivalent diameter.</dd>
+      <dt>Does it need an internet connection?</dt>
+      <dd>No. Every calculation, job and report is made on your iPhone.</dd>
+      <dt>Is there a subscription?</dt>
+      <dd>No. You pay once.</dd>
+      <dt>Where is my data?</dt>
+      <dd>Only on your iPhone. See the <a href="privacy.html">privacy policy</a>.</dd>
+      <dt>Does it replace system design?</dt>
+      <dd>No. DuctJob is an aid for qualified HVAC professionals and does not replace system design, manufacturer data or local code requirements. The materials list covers straight duct only.</dd>
+    </dl>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap"><a href="support.html">Support</a><a href="privacy.html">Privacy</a><span>DuctJob</span></div>
+</footer>
+</body>
+</html>
