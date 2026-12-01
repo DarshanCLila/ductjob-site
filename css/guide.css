@@ -37,4 +37,4 @@ td.num,th.num{text-align:right}
 .cards p{color:var(--muted);margin:6px 0 0;font-size:15.5px}
 footer{border-top:1px solid var(--line);padding:26px 0;color:var(--muted);font-size:14px}
 footer a{color:var(--muted);margin-right:18px}
-@media(max-width:640px){h1{font-size:29px}header nav a{margin-left:0;margin-right:16px}table{font-size:14.5px}th{white-space:normal;vertical-align:bottom}th,td{padding:7px 8px}}
+@media(max-width:640px){h1{font-size:29px}header nav a{margin-left:0;margin-right:16px}.tbl table{min-width:0;font-size:13px}.tbl th{white-space:normal;vertical-align:bottom}.tbl th,.tbl td{padding:6px 5px}.tbl td:last-child{white-space:normal}}
