@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://ductjob.cloudnt.in/sitemap.xml
