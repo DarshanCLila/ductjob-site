@@ -1,0 +1,168 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>What Friction Rate to Use for Duct Sizing (with Example)</title>
+<meta name="description" content="Friction rate is available static pressure times 100 divided by total effective length. A worked example, a lookup table and the effect on duct sizes.">
+<link rel="canonical" href="https://ductjob.cloudnt.in/guides/what-friction-rate-for-duct-sizing/">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="apple-touch-icon" href="/img/icon.png">
+<link rel="stylesheet" href="/css/guide.css">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Duct Job">
+<meta property="og:title" content="What Friction Rate to Use for Duct Sizing (with Example)">
+<meta property="og:description" content="Friction rate is available static pressure times 100 divided by total effective length. A worked example, a lookup table and the effect on duct sizes.">
+<meta property="og:url" content="https://ductjob.cloudnt.in/guides/what-friction-rate-for-duct-sizing/">
+<meta property="og:image" content="https://ductjob.cloudnt.in/img/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="What Friction Rate to Use for Duct Sizing (with Example)">
+<meta name="twitter:description" content="Friction rate is available static pressure times 100 divided by total effective length. A worked example, a lookup table and the effect on duct sizes.">
+<meta name="twitter:image" content="https://ductjob.cloudnt.in/img/og-image.png">
+<meta name="apple-itunes-app" content="app-id=6840536265">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "BlogPosting",
+   "@id": "https://ductjob.cloudnt.in/guides/what-friction-rate-for-duct-sizing/#article",
+   "headline": "What Friction Rate to Use for Duct Sizing (with Example)",
+   "description": "Friction rate is available static pressure times 100 divided by total effective length. A worked example, a lookup table and the effect on duct sizes.",
+   "datePublished": "2026-12-01",
+   "dateModified": "2026-12-01",
+   "mainEntityOfPage": "https://ductjob.cloudnt.in/guides/what-friction-rate-for-duct-sizing/",
+   "image": "https://ductjob.cloudnt.in/img/og-image.png",
+   "inLanguage": "en-US",
+   "author": {
+    "@type": "Person",
+    "name": "Darshan Lila"
+   },
+   "publisher": {
+    "@type": "Organization",
+    "name": "Duct Job",
+    "url": "https://ductjob.cloudnt.in/",
+    "logo": {
+     "@type": "ImageObject",
+     "url": "https://ductjob.cloudnt.in/img/icon.png"
+    }
+   },
+   "about": {
+    "@id": "https://ductjob.cloudnt.in/#app"
+   }
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Duct Job",
+     "item": "https://ductjob.cloudnt.in/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Guides",
+     "item": "https://ductjob.cloudnt.in/guides/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "What friction rate to use",
+     "item": "https://ductjob.cloudnt.in/guides/what-friction-rate-for-duct-sizing/"
+    }
+   ]
+  }
+ ]
+}
+</script>
+</head>
+<body>
+<header><div class="wrap">
+  <a class="brand" href="/"><img src="/img/icon.png" alt="" width="256" height="256">Duct Job</a>
+  <nav><a href="/">App</a><a href="/guides/">Guides</a><a href="/support.html">Support</a></nav>
+</div></header>
+<main><article class="wrap">
+<p class="crumbs"><a href="/">Duct Job</a> › <a href="/guides/">Guides</a> › What friction rate to use</p>
+<h1>What friction rate to use for duct sizing</h1>
+<p class="byline">By Darshan Lila, developer of Duct Job · Published December 1, 2026 · Calculated with the app's own sizing equations</p>
+<div class="answer">
+<p><b>The friction rate for duct sizing is not a fixed number. Calculate it: friction rate = available static pressure × 100 ÷ total effective length.</b> With 0.18 in. of available static pressure and a 250-foot total effective length, the design friction rate is 0.072 in. per 100 feet, lower than the 0.10 many charts assume, so several ducts come out a size larger.</p>
+</div>
+
+<h2>Why 0.10 is so common</h2>
+<p>Many slide-rule duct calculators carry a residential setting of 0.10 in. of water column, and it has become a habit. ACCA's own guidance is that the friction rate should be calculated for each system with Manual D, not assumed. Using 0.10 when the system can only afford less undersizes the ducts.</p>
+
+<h2>How to calculate the friction rate</h2>
+<ol>
+<li><b>Start with the blower.</b> Take the external static pressure the blower can deliver at the design airflow from the manufacturer's blower table.</li>
+<li><b>Subtract everything that is not duct.</b> Coil, filter, supply outlets, return grille, dampers and any other accessories each take part of that pressure. What is left is the available static pressure (ASP).</li>
+<li><b>Find the total effective length.</b> Take the run with the most resistance from the blower to the farthest outlet and back, and add the straight duct length to the equivalent lengths of every fitting on it. That is the total effective length (TEL).</li>
+<li><b>Divide.</b> Friction rate = ASP × 100 ÷ TEL, in inches of water per 100 feet.</li>
+</ol>
+
+<h2>Worked example</h2>
+<p>Illustrative numbers. Use the manufacturer data for the real equipment and components.</p>
+<div class="tbl"><table>
+<thead><tr><th>Item</th><th class=num>Pressure (in. w.c.)</th></tr></thead>
+<tbody>
+<tr><td>Blower external static pressure at design CFM</td><td class=num>0.50</td></tr>
+<tr><td>Cooling coil</td><td class=num>−0.15</td></tr>
+<tr><td>Filter</td><td class=num>−0.08</td></tr>
+<tr><td>Supply outlets</td><td class=num>−0.03</td></tr>
+<tr><td>Return grille</td><td class=num>−0.03</td></tr>
+<tr><td>Balancing dampers</td><td class=num>−0.03</td></tr>
+<tr><td><b>Available static pressure</b></td><td class=num><b>0.18</b></td></tr>
+</tbody></table></div>
+<p>With a total effective length of 250 feet: 0.18 × 100 ÷ 250 = <b>0.072 in. per 100 feet</b>.</p>
+
+<h2>Friction rate lookup table</h2>
+<p>Friction rate for common combinations of available static pressure and total effective length.</p>
+<div class="tbl"><table>
+<thead><tr><th>ASP (in.)</th><th class=num>TEL 200 ft</th><th class=num>250 ft</th><th class=num>300 ft</th><th class=num>350 ft</th><th class=num>400 ft</th></tr></thead>
+<tbody>
+<tr><td>0.10</td><td class=num>0.050</td><td class=num>0.040</td><td class=num>0.033</td><td class=num>0.029</td><td class=num>0.025</td></tr>
+<tr><td>0.15</td><td class=num>0.075</td><td class=num>0.060</td><td class=num>0.050</td><td class=num>0.043</td><td class=num>0.037</td></tr>
+<tr><td>0.20</td><td class=num>0.100</td><td class=num>0.080</td><td class=num>0.067</td><td class=num>0.057</td><td class=num>0.050</td></tr>
+<tr><td>0.25</td><td class=num>0.125</td><td class=num>0.100</td><td class=num>0.083</td><td class=num>0.071</td><td class=num>0.062</td></tr>
+</tbody></table></div>
+
+<h2>How the friction rate changes duct sizes</h2>
+<p>Galvanized duct sized at the example's 0.072 compared with the common 0.08 and 0.10 defaults. Exact diameter, then the standard size you would install.</p>
+<div class="tbl"><table>
+<thead><tr><th class=num>CFM</th><th class=num>At 0.072</th><th class=num>At 0.08</th><th class=num>At 0.10</th></tr></thead>
+<tbody>
+<tr><td class=num>100</td><td class=num>6.2" → <b>7"</b></td><td class=num>6.1" → <b>7"</b></td><td class=num>5.8" → <b>6"</b></td></tr>
+<tr><td class=num>150</td><td class=num>7.2" → <b>8"</b></td><td class=num>7.1" → <b>8"</b></td><td class=num>6.7" → <b>7"</b></td></tr>
+<tr><td class=num>200</td><td class=num>8.0" → <b>8"</b></td><td class=num>7.8" → <b>8"</b></td><td class=num>7.5" → <b>8"</b></td></tr>
+<tr><td class=num>400</td><td class=num>10.4" → <b>12"</b></td><td class=num>10.2" → <b>12"</b></td><td class=num>9.7" → <b>10"</b></td></tr>
+<tr><td class=num>800</td><td class=num>13.4" → <b>14"</b></td><td class=num>13.1" → <b>14"</b></td><td class=num>12.6" → <b>14"</b></td></tr>
+<tr><td class=num>1,200</td><td class=num>15.6" → <b>16"</b></td><td class=num>15.3" → <b>16"</b></td><td class=num>14.6" → <b>16"</b></td></tr>
+</tbody></table></div>
+<p>At 100, 150 and 400 CFM the design friction rate decides the size: sizing at 0.10 instead of 0.072 gives a smaller duct that cannot carry the design airflow with the pressure the system has. That is the undersizing problem in one table.</p>
+
+<h2>Two things that push the friction rate down</h2>
+<ul>
+<li><b>Restrictive components.</b> High-efficiency filters and dirty coils take pressure the ducts would otherwise get.</li>
+<li><b>Long, fitting-heavy runs.</b> Every elbow and takeoff adds equivalent length, and a longer TEL spreads the same pressure thinner.</li>
+</ul>
+<p>Duct Job lets you enter any friction rate, so you can size every run at the rate you calculated rather than a default. For sizes at the two common defaults, see the <a href="/guides/duct-size-chart-cfm/">duct size chart by CFM</a>.</p>
+
+<h2>How these numbers were calculated</h2>
+<p>Every figure on this page comes from the same code that runs in the Duct Job app. Friction loss uses the Darcy equation with the Altshul-Tsal friction factor for standard air (0.075 lb/ft³), the method in the duct design chapter of the ASHRAE Handbook of Fundamentals. Galvanized steel uses an absolute roughness of 0.0003 ft and flex duct 0.003 ft. Rectangular sizes are matched with the <a href="https://www.engineeringtoolbox.com/equivalent-diameter-d_205.html">Huebscher equivalent diameter</a>, which gives the same friction loss as the round duct at the same airflow.</p>
+<p>The flex duct figures assume the duct is pulled fully extended. Flex that sags or is left compressed loses noticeably more pressure, so treat the flex numbers as the best case.</p>
+<div class="cta">
+  <h2>Size it on your phone</h2>
+  <p>Duct Job gives you the round size and rectangular options for any airflow, saves each run to the job, and builds a PDF report with your company name. It works offline. $2.99 once, no subscription.</p>
+  <a class="btn" href="https://apps.apple.com/us/app/id6840536265">Get Duct Job on the App Store</a>
+</div>
+</article></main>
+<footer><div class="wrap">
+  <a href="/">Duct Job</a><a href="/guides/">Duct sizing guides</a><a href="/support.html">Support</a><a href="/privacy.html">Privacy</a>
+  <p style="margin-top:10px">Duct Job is an aid for qualified HVAC professionals. It does not replace system design, manufacturer data or local code requirements.</p>
+</div></footer>
+</body>
+</html>
